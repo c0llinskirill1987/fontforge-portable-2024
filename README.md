@@ -62,3 +62,4 @@ Save as .sfd first, before any edits, and keep that file on the drive next to th
 Fontforge Portable 2024 is a portable build of the open source FontForge font editor. FontForge is developed by its own community and is not affiliated with this page. Windows is a trademark of Microsoft Corporation. Packaging and portability changes belong to the portable build's maintainers.
 
 <!-- m:39abe210ff -->
+
